@@ -1,0 +1,14 @@
+* {
+  font-family: "Poppins", sans-serif;
+}
+
+.banner {
+  background-image: url(/georgie-cobbs-bKjHgo_Lbpo-unsplash.jpg);
+  background-size: cover;
+  background-repeat: no-repeat;
+  padding: 250px 0;
+}
+
+.skills-space{
+  padding: 70px 0;
+}
